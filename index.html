@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f2eee5">
+    <meta name="description" content="Семейная открытка с личными итогами 2026 года и пожеланиями на 2027-й.">
+    <title>Семейная открытка · Новый 2027 год</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="scenes.css">
+    <script src="story-scroll.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="snow" id="snow" aria-hidden="true"></div>
+
+    <main class="postcard" aria-labelledby="screen-title">
+      <div class="cover" aria-hidden="true">
+        <img class="cover-art" src="assets/winter-postcard.jpg" alt="" width="1024" height="1536" fetchpriority="high">
+        <div class="cover-caption">
+          <div class="cover-title">С Новым годом!</div>
+          <div class="cover-year">2027</div>
+        </div>
+      </div>
+
+      <div class="paper">
+        <div class="paper-label"><span class="sparkle" aria-hidden="true"></span><span id="paper-label">Семейная открытка</span></div>
+        <div class="screen" id="screen">
+          <h1 id="screen-title" tabindex="-1">Кого поздравляем первым?</h1>
+          <noscript><p>Включите JavaScript, чтобы открыть поздравления.</p></noscript>
+        </div>
+        <div class="paper-signature">С любовью, Артём <span class="sparkle" aria-hidden="true"></span></div>
+      </div>
+    </main>
+
+    <main class="story-reader" id="story-reader" aria-describedby="story-hint" hidden></main>
+    <div class="story-navigation" id="story-navigation" hidden>
+      <div class="story-progress" id="story-progress" role="progressbar"
+        aria-label="Ход просмотра итогов" aria-valuemin="0"></div>
+      <div class="story-hint" id="story-hint"></div>
+    </div>
+
+    <template id="greeting-scene">
+      <div class="greeting-scene" aria-hidden="true">
+        <div class="scene-year"></div>
+        <div class="scene-art"></div>
+        <div class="scene-sparks"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </template>
+
+    <template id="name-card">
+      <li><button type="button" class="name-card">
+        <span class="name"></span>
+        <span class="arrow" aria-hidden="true"></span>
+      </button></li>
+    </template>
+    <template id="action-button">
+      <button type="button" class="action action-primary">
+        <span class="action-label"></span>
+        <span class="arrow" aria-hidden="true"></span>
+      </button>
+    </template>
+
+    <template id="constellation">
+      <div class="scene-object constellation">
+        <span class="orbit orbit-outer"></span><span class="orbit orbit-inner"></span>
+        <span class="trail trail-first"></span><span class="trail trail-second"></span><span class="trail trail-third"></span>
+        <i class="star star-first"></i><i class="star star-second"></i><i class="star star-third"></i><i class="star star-main"></i>
+        <span class="audience"><span class="follower-count"></span> <small>подписчиков</small></span>
+        <span class="milestone">100 000 <small>цель на 2027</small></span>
+      </div>
+      <div class="scene-object reel-art">
+        <span class="film-frame"><i></i></span>
+        <span class="reel-stat"><span class="reel-views"></span><small>просмотров</small></span>
+      </div>
+    </template>
+    <template id="dinner">
+      <div class="scene-object dinner">
+        <span class="table-line"></span>
+        <span class="dish-spark dish-spark-left"></span><span class="dish-spark dish-spark-right"></span>
+        <span class="steam steam-first"></span><span class="steam steam-second"></span>
+        <img class="serving-dish" src="assets/beef-stroganoff.webp" alt="" width="672" height="232">
+        <span class="cloche"></span>
+      </div>
+    </template>
+    <template id="notebook">
+      <div class="scene-object notebook">
+        <span class="book-paper"></span>
+        <span class="book-sea"><i></i></span>
+        <span class="book-cover"><i></i></span>
+        <span class="book-leaf"><i></i></span>
+        <span class="book-year">2027</span>
+      </div>
+    </template>
+  </body>
+</html>
